@@ -4,6 +4,26 @@
   --bg: #f5f7fb;
   --surface: #ffffff;
   --surface-secondary: #f8f9fc;
+  --navbar-bg: #ffffffe0;
+
+  --text: #172033;
+  --text-secondary: #697386;
+  --text-muted: #929bad;
+
+  --primary: #635bdb;
+  --primary-hover: #5148c5;
+  --primary-light: #eeedff;
+
+  --border: #e9ebf2;
+
+  --success: #16a477;
+  --success-bg: #e8f8f1;
+
+  --danger: #e05252;
+  --danger-bg: #fff0f0;
+
+  --shadow: 0 8px 30px #1e293b0b;
+  --shadow-hover: 0 12px 35px #1e293b17;
 
   --space-xs: 6px;
   --space-sm: 10px;
@@ -15,3 +35,37 @@
   --motion-standard: all 0.25s;
   --motion-fast: all 0.2s;
 }
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+  background: var(--bg);
+  color: var(--text);
+  font-family: "Inter", sans-serif;
+  transition: var(--motion-standard) ease;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: not-allowed;
+}
+
+button:focus-visible,
+a:focus-visible {
+  outline: 3px solid var(--primary);
+  outline-offset: 3px;
+}
+
