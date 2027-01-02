@@ -59,6 +59,10 @@ button {
   cursor: pointer;
 }
 
+a {
+  text-decoration: none;
+}
+
 button:disabled {
   cursor: not-allowed;
 }
@@ -69,3 +73,49 @@ a:focus-visible {
   outline-offset: 3px;
 }
 
+.header {
+  width: 100%;
+  height: 70px;
+
+  background: var(--navbar-bg);
+  border-bottom: 1px solid var(--border);
+}
+
+.navbar {
+  max-width: 1150px;
+  height: 100%;
+
+  margin: auto;
+  padding: 0 var(--space-lg);
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+
+  color: var(--text);
+  font-size: 22px;
+  font-weight: 800;
+  letter-spacing: -1px;
+}
+
+.brand-icon {
+  width: 36px;
+  height: 36px;
+
+  display: grid;
+  place-items: center;
+
+  color: var(--primary);
+  background: var(--primary-light);
+  border-radius: var(--space-sm);
+}
+
+.brand-highlight {
+  color: var(--primary);
+}
